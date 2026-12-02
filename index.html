@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#10131a">
-  <meta name="description" content="Privacy Policy for the Mood Blocks Android application.">
+  <meta name="description" content="Privacy Policy for the Mood Blocks Android and iOS application.">
   <title>Privacy Policy for Mood Blocks</title>
   <style>
     :root {
@@ -226,7 +226,7 @@
 <body>
   <div class="page">
     <header class="hero">
-      <p class="eyebrow">Mood Blocks · Android</p>
+      <p class="eyebrow">Mood Blocks · Android &amp; iOS</p>
       <h1>Privacy Policy for Mood Blocks</h1>
       <p class="lead">
         This Privacy Policy explains how Mood Blocks handles information when you play the game,
@@ -234,9 +234,9 @@
       </p>
       <div class="meta" aria-label="Application details">
         <span class="pill">App: Mood Blocks</span>
-        <span class="pill">Package: com.moodblocks.game</span>
+        <span class="pill">Package / Bundle ID: com.moodblocks.game</span>
         <span class="pill">Developer: Oğuzhan Dilmaç</span>
-        <span class="pill">Effective: August 19, 2026</span>
+        <span class="pill">Effective: December 2, 2026</span>
       </div>
     </header>
 
@@ -244,14 +244,15 @@
       <section class="summary" aria-labelledby="summary-title">
         <h2 id="summary-title">Privacy at a glance</h2>
         <p>
-          Mood Blocks supports Google Sign-In to protect your game progression, scores, and account across devices using Firebase Authentication.
-          Your account identity is tied to a secure Firebase Authentication User ID (UID). Player nicknames are chosen independently by you and
-          never leak your private Gmail address on public leaderboards.
+          You can play Mood Blocks as a guest without an account. Creating an account is optional: it uses an email address and a PIN through
+          Firebase Authentication to protect your game progression, scores, and account across devices. Your account identity is tied to a
+          Firebase Authentication User ID (UID). Player nicknames are chosen independently by you, and your email address is never shown on
+          public leaderboards.
         </p>
         <div class="data-grid">
           <div class="data-card">
             <strong>Authentication & Identity</strong>
-            <span>Google Sign-In via Firebase Authentication UID. Your email is kept strictly private for auth purposes.</span>
+            <span>Optional email + PIN account via Firebase Authentication (UID). Your email address is used only to sign in and is never shown publicly. Guest play needs no account.</span>
           </div>
           <div class="data-card">
             <strong>Leaderboard & Progression</strong>
@@ -263,7 +264,7 @@
           </div>
           <div class="data-card">
             <strong>Account Deletion Control</strong>
-            <span>You can delete your entire account, nickname reservation, and leaderboard records directly in app settings (Market &gt; Hesabı Sil).</span>
+            <span>You can delete your entire account, nickname reservation, and leaderboard records directly in the app: Settings (gear icon) &gt; Hesabı sil (Delete account).</span>
           </div>
         </div>
       </section>
@@ -304,9 +305,11 @@
           Mood Blocks includes the Google Mobile Ads SDK and Google's User Messaging Platform (UMP) SDK.
           The Mobile Ads SDK may automatically collect or share IP address, app interactions (such as app
           launches, taps, and ad or video views), diagnostic information (such as launch time, hang rate,
-          and energy use), and device or account identifiers such as the Android advertising ID and app set ID.
-          The app does not request precise or approximate location, contacts, photos, camera, microphone,
-          phone number, or email address.
+          and energy use), and device or account identifiers such as the Android advertising ID and app set ID
+          or, on iOS, the identifier for vendors (IDFV). On iOS the app does not request App Tracking Transparency
+          permission and does not access the advertising identifier (IDFA).
+          The app does not request precise location, contacts, photos, camera, microphone, or phone number.
+          An email address is collected only if you choose to create an account.
         </p>
         <p>
           Internet services necessarily receive technical network information when your device connects.
@@ -331,7 +334,7 @@
           You can reopen the consent or privacy-options form from
           <strong>Market &gt; Privacy Options (Gizlilik Seçenekleri)</strong>
           whenever Google indicates that the option is required. You can also reset or delete the Android
-          advertising ID from your device's privacy settings. Advertising and consent requests are transmitted
+          advertising ID from your device's privacy settings, or limit ad tracking in iOS Settings &gt; Privacy &amp; Security. Advertising and consent requests are transmitted
           using TLS. Google and participating advertising technology providers may process the technical,
           interaction, diagnostic, and identifier data described above for advertising, analytics, fraud
           prevention, security, and regulatory compliance.
@@ -341,11 +344,12 @@
       <section aria-labelledby="notifications-title">
         <h2 id="notifications-title">Local return reminders</h2>
         <p>
-          If you grant Android's notification permission and enable reminders, Mood Blocks may schedule
+          On Android, if you grant the notification permission and enable reminders, Mood Blocks may schedule
           friendly reminders on your device after periods of inactivity. These notifications are created and
           scheduled locally by the app. Mood Blocks does not use Firebase Cloud Messaging (FCM), does not
           generate or upload a push-notification token, and does not send notification scheduling data to a
           developer server. You can turn reminders off in the app or disable notifications in Android settings.
+          The iOS version does not use reminders or notifications.
         </p>
       </section>
 
@@ -447,8 +451,8 @@
       <section aria-labelledby="children-title">
         <h2 id="children-title">Children's privacy</h2>
         <p>
-          Mood Blocks is intended for players aged 13 and older. It does not ask for age, email address, phone number,
-          or a real-world identity. The public leaderboard does accept a player-chosen name, so children should
+          Mood Blocks is intended for players aged 13 and older. It does not ask for age, phone number, or a real-world identity; an email address is requested
+          only if a player chooses to create an optional account. The public leaderboard does accept a player-chosen name, so children should
           use a nickname that does not reveal their real name or other personal information. Where required by
           local law, children should use the app with permission and supervision from a parent or guardian.
         </p>
@@ -466,10 +470,11 @@
           to complain to a local data-protection authority.
         </p>
         <ul>
-          <li>Clear local information through Android's app-storage settings or by uninstalling the app.</li>
+          <li>Clear local information through Android's app-storage settings or by uninstalling the app (on iOS, delete the app).</li>
           <li>Use a non-identifying nickname for the public leaderboard.</li>
           <li>Review advertising consent choices from Market &gt; Privacy Options (Gizlilik Seçenekleri) when available.</li>
-          <li>Reset or delete the Android advertising ID in Android privacy settings.</li>
+          <li>Reset or delete the Android advertising ID in Android privacy settings, or limit ad tracking in iOS privacy settings.</li>
+          <li>Delete your account and leaderboard records in the app: Settings (gear icon) &gt; Hesabı sil.</li>
           <li>Turn local reminders off in the app or disable notifications in Android settings.</li>
           <li>Contact the developer about a leaderboard record or privacy request.</li>
         </ul>
